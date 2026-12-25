@@ -1,30 +1,56 @@
-import React from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import portfolioImage from '../../assets/portfolioImage.png'
+import portfolioData from '../../data.json'
 
 const Intro = () => {
-    const navigate = useNavigate();
+    const { profile } = portfolioData
+
     return (
-        <div className='text-white lg:gap-20 lg:grid grid-cols-2 mt-5 lg:px-5 lg:p-0 items-center px-3'>
-            <div className='lg:mx-10'>
-                <div className=' flex items-center gap-2 bg-primary-dark/20 w-fit mb-2 rounded-2xl animate-reveal delay-100'>
-                    <span className="relative flex size-3">
-                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ternary-dark opacity-75"></span>
-                        <span className="relative inline-flex size-3 rounded-full bg-ternary-dark"></span>
-                    </span>
-                    <p className='text-sm'>AVAILABLE FOR NEW PROJECT</p>
+        <section className='mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-5 py-8 sm:px-8 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12 lg:px-10 lg:py-12'>
+            <div>
+                <div className='mb-4 inline-flex items-center gap-2 rounded-full bg-primary-dark/20 px-3 py-1.5 text-white'>
+                    <span aria-hidden='true' className='size-2.5 rounded-full bg-ternary-dark motion-safe:animate-pulse' />
+                    <p className='text-xs font-semibold tracking-wide sm:text-sm'>{profile.availability.toUpperCase()}</p>
                 </div>
-                <h1 className='font-bold text-5xl lg:text-7xl mb-5 animate-reveal delay-150'>Hi, I'm <span className='bg-clip-text text-transparent bg-linear-to-r from-primary-dark to-secondary-dark'>Abrham</span>,<br /> Full-Stack Developer.</h1>
-                <p className='text-gray-500 mb-5 animate-reveal delay-150'>An Information Systems student and developer. I turn ideas into functional, production-ready code, focusing on utility-first styling and robust API architectures that scale with your users.</p>
-                <div className='flex gap-3 animate-reveal delay-150'>
-                    <button className=' text-neutral-dark bg-linear-to-r from-secondary-dark to-primary-dark px-4 rounded-3xl py-2 hover:shadow-lg shadow-primary-dark hover:scale-105 transition-all duration-1000' onClick={() => navigate('/works')}>View Work</button>
-                    <button className=' text-white bg-neutral-dark px-4 rounded-3xl py-2 hover:scale-105 transition-all duration-1000' onClick={() => navigate('/blog')}>Read More</button>
+                <h1 className='mb-5 max-w-3xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-6xl xl:text-7xl'>
+                    Hi, I&apos;m <span className='bg-linear-to-r from-primary-dark to-secondary-dark bg-clip-text text-transparent'>Abrham</span>.
+                    <span className='mt-2 block'>Web and Android Developer.</span>
+                </h1>
+                <p className='mb-3 text-xl font-semibold leading-8 text-white sm:text-2xl'>
+                    I build responsive web apps designed to scale as your user base grows.
+                </p>
+                <p className='mb-6 max-w-2xl leading-7 text-gray-300'>
+                    As an Information Systems student, I build web and Android apps that make everyday services easier to use for local businesses and communities.
+                </p>
+
+                <div className='flex flex-wrap gap-3'>
+                    <Link to='/works' className='rounded-full bg-linear-to-r from-secondary-dark to-primary-dark px-5 py-2.5 font-semibold text-neutral-dark transition hover:scale-105 hover:shadow-lg hover:shadow-primary-dark/40'>
+                        View projects
+                    </Link>
+                    <Link to='/blog' className='rounded-full border border-white/25 px-5 py-2.5 font-semibold text-white transition hover:border-white/60 hover:bg-white/5'>
+                        About me
+                    </Link>
+                    <Link to='/resume' className='rounded-full border border-secondary-dark px-5 py-2.5 font-semibold text-white transition hover:bg-secondary-dark/15'>
+                        View résumé
+                    </Link>
+                </div>
+
+                <div className='mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-gray-200'>
+                    <a href={profile.github} target='_blank' rel='noreferrer' className='underline decoration-primary-dark underline-offset-4 hover:text-ternary-dark'>GitHub</a>
+                    <a href={profile.linkedin} target='_blank' rel='noreferrer' className='underline decoration-primary-dark underline-offset-4 hover:text-ternary-dark'>LinkedIn</a>
+                    <a href={`mailto:${profile.email}`} className='underline decoration-primary-dark underline-offset-4 hover:text-ternary-dark'>Email</a>
                 </div>
             </div>
-            <div className='animate-reveal delay-150'>
-                <img src={portfolioImage} alt="" className='mt-5 rounded-t-3xl lg:h-150 mask-[linear-gradient(to_bottom,black_90%,transparent_100%)]' />
+
+            <div className='mx-auto w-full max-w-md lg:max-w-none'>
+                <img
+                    src={portfolioImage}
+                    alt='Black-and-white portrait of a person wearing a suit'
+                    className='aspect-[4/5] max-h-[32rem] w-full rounded-3xl object-cover object-top shadow-2xl shadow-black/30 sm:max-h-[38rem] lg:max-h-[44rem]'
+                    fetchPriority='high'
+                />
             </div>
-        </div>
+        </section>
     )
 }
 

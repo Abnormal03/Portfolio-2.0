@@ -1,33 +1,39 @@
-import React from 'react'
+import portfolioData from '../../data.json'
 
 const MyStory = () => {
+    const { profile } = portfolioData
+
     return (
-        <div className='grid grid-cols-1 md:grid-cols-3 gap-5 animate-swipe delay-100'>
-            <div className='bg-primary-dark rounded-sm  h-fit max '>
-                <h1 className='font-bold text-4xl bg-neutral-dark ml-1 pl-2 py-2'>My Story</h1>
-            </div>
-
-            <div className='col-span-2'>
-                <div className='flex flex-col gap-5 text-gray-400 mt-3'>
-                    <p>I didn't start with a master plan. Like most students, I was lost, hearing everyone complain about how their majors were "the worst." One night, my friends all claimed they wanted to be software engineers. Not wanting to be the only one without a clue, I said it too: <span className='text-white font-bold'>"I'm going to be a software engineer."</span> </p>
-
-                    <p className='text-sm'>That "lie" became my reality. We all started in pre-engineering, but when the odds of actually getting into the software department hit a 5% survival rate, I didn't wait around. I transfered to <span className='font-bold text-white'>Information Systems {"(IS)"}</span> , and it was the best move I ever made.
-
-                        What started as following my friends turned into a genuine obsession with code. Today, I'm not just saying I'm a developer—I'm building full-stack MERN apps and mobile projects with React Native. I might have stumbled into tech, but I'm staying because <span className='font-bold text-white'>I love the build.</span> </p>
+        <section className='border-t border-white/10 bg-neutral-dark px-5 py-12 sm:px-8 lg:px-10 lg:py-16'>
+            <div className='mx-auto grid w-full max-w-7xl gap-8 md:grid-cols-[0.8fr_1.2fr] lg:gap-16'>
+                <div>
+                    <p className='text-sm font-semibold text-ternary-dark'>MY BACKGROUND</p>
+                    <h2 className='mt-2 max-w-md text-3xl font-bold leading-tight text-white sm:text-4xl'>A path into building software</h2>
                 </div>
 
-                <div className='grid grid-cols-2 justify-center  items-center'>
-                    <div className='min-h-25 flex flex-col items-center justify-center '>
-                        <p className='text-primary-dark text-sm'>LOCATION</p>
-                        <h1 className='text-sm'>Addis Ababa, Ethiopia</h1>
+                <div>
+                    <div className='flex flex-col gap-5 leading-7 text-gray-300'>
+                        <p>I didn&apos;t begin with a clear plan. In pre-engineering, I first imagined becoming a software engineer because my friends did. When I learned how limited entry to the software department was, I chose Information Systems instead.</p>
+                        <p>That choice became a better fit than I expected. I found a field where I could connect technology with practical needs, and started building projects to learn how software works from the interface through to the backend.</p>
+                        <p>Now I work on full-stack web applications, mobile projects with React Native, and tools that help people turn information into action. I&apos;m still learning, and I enjoy making each project more useful and easier to use.</p>
                     </div>
-                    <div className='min-h-25 flex flex-col items-center justify-center '>
-                        <p className='text-primary-dark text-sm'>STATUS</p>
-                        <h1 className='flex items-center gap-2 text-sm'> <p className='p-1 rounded-lg bg-ternary-dark w-fit'></p> Availbale</h1>
-                    </div>
+
+                    <dl className='mt-8 grid gap-4 border-t border-white/10 pt-5 sm:grid-cols-2'>
+                        <div>
+                            <dt className='text-xs font-semibold tracking-wide text-ternary-dark'>LOCATION</dt>
+                            <dd className='mt-1 text-sm text-white'>{profile.location}</dd>
+                        </div>
+                        <div>
+                            <dt className='text-xs font-semibold tracking-wide text-ternary-dark'>AVAILABILITY</dt>
+                            <dd className='mt-1 flex items-center gap-2 text-sm text-white'>
+                                <span aria-hidden='true' className='size-2 rounded-full bg-ternary-dark' />
+                                {profile.availability}
+                            </dd>
+                        </div>
+                    </dl>
                 </div>
             </div>
-        </div>
+        </section>
     )
 }
 

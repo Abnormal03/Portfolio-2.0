@@ -1,18 +1,20 @@
-import MiniProjects from '../components/Work/MiniProjects';
-import SelectedWorks from '../components/Work/SelectedWorks';
-import SchoolProjects from '../components/Work/SchoolProjects';
+import MiniProjects from '../components/Work/MiniProjects'
+import SelectedWorks from '../components/Work/SelectedWorks'
+import SchoolProjects from '../components/Work/SchoolProjects'
 
-const Works = () => {
-    return (
-        <div className='h-fit text-white w-full bg-linear-to-br from-neutral-dark/90 to-neutral-dark p-5 overflow-hidden'>
+const Works = () => (
+    <main className='w-full flex-1 bg-linear-to-br from-neutral-dark/90 to-neutral-dark text-white'>
+        <div className='mx-auto w-full max-w-7xl px-5 py-8 sm:px-8 lg:px-10 lg:py-12'>
+            <header className='max-w-3xl'>
+                <p className='text-sm font-semibold tracking-wide text-ternary-dark'>SELECTED WORK</p>
+                <h1 className='mt-2 text-4xl font-bold sm:text-5xl'>Projects</h1>
+                <p className='mt-4 leading-7 text-gray-300'>Web, mobile, and academic projects I&apos;ve worked on. Each case study shares the problem, decisions, and outcomes behind the work.</p>
+            </header>
             <SelectedWorks />
-            <p className='text-gray-400 hidden lg:block my-5 text-sm'>Note: The links will take you to a github repository where everythings is. feel free to <span className='text-ternary-dark underline cursor-pointer'>get in touch.</span></p>
-
             <MiniProjects />
-
             <SchoolProjects />
         </div>
-    )
-}
+    </main>
+)
 
 export default Works

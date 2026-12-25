@@ -1,19 +1,26 @@
-import React from 'react'
 import portfolioImage from '../../assets/portfolioImage.png'
 
-const About = () => {
-    return (
-        <div className='grid grid-cols-1 lg:grid-cols-2 items-center h-fit gap-20 lg:gap-0 mb-20 animate-reveal delay-150'>
-            <div className='self-end'>
-                <p className='font-light text-sm text-ternary-dark'>THE ARCHITECT OF DESIGN SCIENCE</p>
-                <h1 className='font-bold text-6xl lg:text-8xl'>About <span className='text-primary-dark italic'>Me</span></h1>
-            </div>
-
-            <div className='md:m-5 mb-0 lg:p-5'>
-                <img src={portfolioImage} alt="" className='lg:max-h-200 rounded-lg lg:rounded-4xl mask-[linear-gradient(to_bottom,black_90%,transparent_100%)]' />
-            </div>
+const About = () => (
+    <section className='mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-5 py-8 sm:px-8 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12 lg:px-10 lg:py-12'>
+        <div>
+            <p className='mb-4 text-sm font-semibold tracking-wide text-ternary-dark'>ABOUT ME</p>
+            <h1 className='mb-5 max-w-3xl text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-6xl xl:text-7xl'>
+                About <span className='bg-linear-to-r from-primary-dark to-secondary-dark bg-clip-text text-transparent'>me</span>
+            </h1>
+            <p className='max-w-2xl text-lg leading-8 text-gray-300 sm:text-xl'>
+                I&apos;m an Information Systems student building practical web and Android apps for local businesses and communities.
+            </p>
         </div>
-    )
-}
+
+        <div className='mx-auto w-full max-w-md lg:max-w-none'>
+            <img
+                src={portfolioImage}
+                alt='Black-and-white portrait of Abrham wearing a suit'
+                className='aspect-[4/5] max-h-[32rem] w-full rounded-3xl object-cover object-top shadow-2xl shadow-black/30 sm:max-h-[38rem] lg:max-h-[44rem]'
+                fetchPriority='high'
+            />
+        </div>
+    </section>
+)
 
 export default About

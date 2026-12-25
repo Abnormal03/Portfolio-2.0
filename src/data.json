@@ -1,0 +1,393 @@
+{
+  "projects": [
+    {
+      "slug": "betoch-rentals",
+      "title": "Betoch Rentals — Short-Term Rental Platform for Ethiopia",
+      "shortTitle": "Betoch Rentals",
+      "type": "Full-Stack Web Development",
+      "stack": [
+        "PostgreSQL",
+        "Express",
+        "React",
+        "Node.js"
+      ],
+      "year": "2026",
+      "section": "featured",
+      "status": "Live demo",
+      "image": "Betoch.png",
+      "imageAlt": "Screenshot of the Betoch short-term rental landing page",
+      "description": "A short-term rental platform shaped around the Ethiopian market, with multilingual experiences and local payment support as product goals.",
+      "liveUrl": "https://short-term-rental-platform.vercel.app/",
+      "repositoryUrl": "https://github.com/Abnormal03/Short-Term-Rental-Platform",
+      "caseStudy": {
+        "problem": "Many global rental products are not designed around local languages and payment habits. I wanted to explore how a familiar short-term rental experience could better serve people booking stays in Ethiopia.",
+        "role": "I worked across the React experience, API, database, booking flow, and payment integration.",
+        "decisions": [
+          "Used PostgreSQL, Express, React, and Node.js to build a full-stack booking product.",
+          "Designed the booking and payment flow to address booking conflicts, payment verification, and incomplete checkouts.",
+          "Made multilingual experiences and locally relevant payment support product goals."
+        ],
+        "outcomes": [
+          "Published a live demo.",
+          "Implemented booking and payment flow improvements; integration checks remain to be completed."
+        ]
+      }
+    },
+    {
+      "slug": "gym-booking-management",
+      "title": "Gym Booking and Management Platform",
+      "shortTitle": "Gym Booking Platform",
+      "type": "Mobile, Web, and API Development",
+      "stack": [
+        "TypeScript",
+        "Prisma"
+      ],
+      "year": "2026",
+      "section": "featured",
+      "status": "Live demo",
+      "image": "gym-app.png",
+      "imageAlt": "Screenshot of the Gym Platform booking landing page",
+      "description": "A connected platform for gym members and operators, spanning member mobile experiences, bookings, checkout, trainer workflows, and management tools.",
+      "liveUrl": "https://gym-app-and-website-application.vercel.app",
+      "repositoryUrl": "https://github.com/Abnormal03/Gym-App-and-Website",
+      "caseStudy": {
+        "problem": "Gym members and operators need one connected way to discover gyms, manage memberships, book services, and handle payments and trainer workflows.",
+        "role": "I contributed across the member mobile experience, backend API, and web portal, including booking and checkout flows and trainer-related features.",
+        "decisions": [
+          "Kept booking and payment state on the backend so clients can recover checkout, retry eligible payments, and cancel through server-side rules.",
+          "Added quote review and reconfirmation so a changed checkout amount is shown before payment proceeds.",
+          "Separated trainer registration and approval from member flows, with administrator review before trainer tools become available."
+        ],
+        "outcomes": [
+          "Implemented member authentication, profiles, gym discovery, bookings, checkout recovery, trainer selection, payout and ledger UI, and trainer approval workflows.",
+          "Project notes record successful type, syntax, and production-build checks. Live trainer onboarding checks and product-owner review remain release work."
+        ]
+      }
+    },
+    {
+      "slug": "doc-to-action-agent",
+      "title": "Doc-to-Action Agent",
+      "shortTitle": "Doc-to-Action Agent",
+      "type": "AI Agent Development",
+      "stack": [],
+      "year": "2026",
+      "section": "featured",
+      "status": "Live demo",
+      "image": "doc-to-action.png",
+      "imageAlt": "Screenshot of the Doc2Action document-to-checklist landing page",
+      "description": "A document assistant that turns dense notices into actionable checklists with owners, deadlines, and source citations.",
+      "liveUrl": "https://ai-document-to-action.vercel.app",
+      "repositoryUrl": "https://github.com/Abnormal03/AI-Document-to-action",
+      "caseStudy": {
+        "problem": "Important tasks, owners, and deadlines can be buried in long notices, making them easy to miss or difficult to track.",
+        "role": "I designed and built a document-to-action workflow that extracts candidate tasks and presents them for review.",
+        "decisions": [
+          "Organized extracted tasks with owners, deadlines, and source citations.",
+          "Kept results editable and reviewable so people can check them before acting."
+        ],
+        "outcomes": [
+          "Built a live demo that turns document content into an actionable checklist with source context."
+        ]
+      }
+    },
+    {
+      "slug": "stock-pulse",
+      "title": "Stock Pulse — Stock Portfolio",
+      "shortTitle": "Stock Pulse",
+      "type": "Full-Stack Web Development",
+      "stack": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js"
+      ],
+      "year": "2026",
+      "section": "featured",
+      "status": "V1 complete · development ongoing",
+      "image": "StockPulse.png",
+      "imageAlt": "Abstract stock chart illustration",
+      "description": "A stock portfolio application centered on portfolio visibility, market charts, and trade workflows.",
+      "liveUrl": "",
+      "repositoryUrl": "https://github.com/Abnormal03/Stoke-Pulse-backend",
+      "caseStudy": {
+        "problem": "People tracking a stock portfolio need a clear view of their holdings and the market information behind their decisions.",
+        "role": "I built the first version of the full-stack stock portfolio application and its backend API.",
+        "decisions": [
+          "Used the MERN stack for the application and API.",
+          "Organized the product around portfolio visibility, daily chart data, and buy/sell workflows."
+        ],
+        "outcomes": [
+          "Completed the first version; further development is ongoing.",
+          "Portfolio visibility, daily charts, and buy/sell workflows are central to the project."
+        ]
+      }
+    },
+    {
+      "slug": "tech-gear",
+      "title": "Tech Gear — Peer-to-Peer E-Commerce",
+      "shortTitle": "Tech Gear",
+      "type": "Full-Stack Web Development",
+      "stack": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js"
+      ],
+      "year": "2025",
+      "section": "featured",
+      "status": "Completed",
+      "image": "TechGear.png",
+      "imageAlt": "Illustrated developer workspace",
+      "description": "A peer-to-peer marketplace where people can list items and buy products from other sellers.",
+      "liveUrl": "",
+      "repositoryUrl": "https://github.com/Abnormal03/TechGear-Backend",
+      "caseStudy": {
+        "problem": "People need a straightforward way to sell items directly to other people and discover products offered by other sellers.",
+        "role": "I developed the marketplace application and backend services for buyer and seller workflows.",
+        "decisions": [
+          "Used the MERN stack to connect a React marketplace interface to a Node.js and Express API backed by MongoDB.",
+          "Focused the product on peer listings and browsing items offered by other sellers."
+        ],
+        "outcomes": [
+          "Completed the project and published its backend repository.",
+          "Built a marketplace concept for listing items and browsing products from other users."
+        ]
+      }
+    },
+    {
+      "slug": "extension-manager",
+      "title": "Extension Manager",
+      "shortTitle": "Extension Manager",
+      "type": "Web Development",
+      "stack": [
+        "React"
+      ],
+      "year": "2024",
+      "section": "mini",
+      "status": "Completed",
+      "image": "ExtensionManager.png",
+      "imageAlt": "Digital network illustration",
+      "description": "A React project for activating and deactivating extensions.",
+      "liveUrl": "",
+      "repositoryUrl": "https://github.com/Abnormal03/Extension-Manager",
+      "caseStudy": {
+        "problem": "Users need a simple way to see available extensions and switch them on or off.",
+        "role": "I built this as one of my first React projects.",
+        "decisions": [
+          "Used React to keep extension state and controls interactive.",
+          "Focused the first version on a direct activate/deactivate interaction."
+        ],
+        "outcomes": [
+          "Completed a small React application and published its source code."
+        ]
+      }
+    },
+    {
+      "slug": "portfolio-1",
+      "title": "Personal Portfolio 1.0",
+      "shortTitle": "Portfolio 1.0",
+      "type": "Web Development",
+      "stack": [],
+      "year": "2024",
+      "section": "mini",
+      "status": "Completed",
+      "image": "Portfolio.avif",
+      "imageAlt": "Abstract portfolio and growth illustration",
+      "description": "An early personal portfolio created while learning web development fundamentals and presenting school projects.",
+      "liveUrl": "",
+      "repositoryUrl": "https://github.com/Abnormal03/Portfolio",
+      "caseStudy": {
+        "problem": "I needed a place to present the projects I had completed while learning web development.",
+        "role": "I designed and built the first version of my personal portfolio.",
+        "decisions": [
+          "Focused the site on a simple project showcase and an approachable introduction."
+        ],
+        "outcomes": [
+          "Created an early portfolio that documented school work and learning progress."
+        ]
+      }
+    },
+    {
+      "slug": "blog-card-preview",
+      "title": "Blog Card Preview",
+      "shortTitle": "Blog Card Preview",
+      "type": "Web Development",
+      "stack": [],
+      "year": "2023",
+      "section": "mini",
+      "status": "Completed",
+      "image": "BlogCard.png",
+      "imageAlt": "Abstract illustration for search and reviews",
+      "description": "A small web challenge focused on presenting a blog card and reader review content.",
+      "liveUrl": "",
+      "repositoryUrl": "https://github.com/Abnormal03/BlogCardPreviews",
+      "caseStudy": {
+        "problem": "The challenge was to make a compact blog preview and review easy to scan.",
+        "role": "I implemented the challenge as a small frontend project.",
+        "decisions": [
+          "Kept the card focused on the article preview and reader feedback."
+        ],
+        "outcomes": [
+          "Completed the interface and published the source repository."
+        ]
+      }
+    },
+    {
+      "slug": "food-discovery",
+      "title": "Food Discovery API",
+      "shortTitle": "Food Discovery",
+      "type": "Backend Development",
+      "stack": [],
+      "year": "2025",
+      "section": "mini",
+      "status": "API complete · mobile app planned",
+      "image": "FoodDiscovery.avif",
+      "imageAlt": "Food Discovery project image",
+      "description": "A backend API for saving users’ favorite meals for a planned React Native app.",
+      "liveUrl": "",
+      "repositoryUrl": "https://github.com/Abnormal03/foodDiscovery",
+      "caseStudy": {
+        "problem": "A mobile food discovery experience needs to save a user's favorite meals for later use.",
+        "role": "I built the backend API for the planned mobile experience.",
+        "decisions": [
+          "Separated favorite-meal storage into a backend service so a mobile client can use it."
+        ],
+        "outcomes": [
+          "Published the API source for a planned React Native client."
+        ]
+      }
+    },
+    {
+      "slug": "job-for-all",
+      "title": "Job for All",
+      "shortTitle": "Job for All",
+      "type": "Academic Project · Object-Oriented Programming",
+      "stack": [
+        "Java"
+      ],
+      "year": "2024",
+      "section": "academic",
+      "status": "School project",
+      "image": "JobForAll.jpg",
+      "imageAlt": "Hiring sign image",
+      "description": "A Java GUI application concept for a job-seeking and hiring platform.",
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "caseStudy": {
+        "problem": "Job seekers and employers need a shared way to find and match around job opportunities.",
+        "role": "I contributed to a class project assigned for object-oriented programming.",
+        "decisions": [
+          "Used Java and a graphical user interface to represent the seek-and-hire workflow."
+        ],
+        "outcomes": [
+          "Completed a school project demonstrating an object-oriented application concept."
+        ]
+      }
+    },
+    {
+      "slug": "information-retrieval-system",
+      "title": "Information Retrieval System",
+      "shortTitle": "Information Retrieval System",
+      "type": "Academic Project · Python",
+      "stack": [
+        "Python"
+      ],
+      "year": "2024",
+      "section": "academic",
+      "status": "School project",
+      "image": "ISR.avif",
+      "imageAlt": "Digital network illustration",
+      "description": "A Python project demonstrating how search systems process text and extract keywords.",
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "caseStudy": {
+        "problem": "Students need to understand how search systems turn raw text into useful results.",
+        "role": "I built this as an information retrieval school project.",
+        "decisions": [
+          "Used Python to process text and extract keywords as part of the retrieval workflow."
+        ],
+        "outcomes": [
+          "Demonstrated core text-processing and keyword-extraction concepts in a school project."
+        ]
+      }
+    },
+    {
+      "slug": "network-design",
+      "title": "Network Design and Implementation",
+      "shortTitle": "Network Design",
+      "type": "Academic Project · Networking",
+      "stack": [],
+      "year": "2025",
+      "section": "academic",
+      "status": "School project",
+      "image": "Network.avif",
+      "imageAlt": "Abstract illustration of connected network points",
+      "description": "A university campus/building network design project with a contribution to the design and implementation.",
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "caseStudy": {
+        "problem": "A university building needs a planned network that connects its users and spaces reliably.",
+        "role": "I contributed to the design and implementation of a campus/building network project.",
+        "decisions": [
+          "Used the building and campus requirements to guide the network design."
+        ],
+        "outcomes": [
+          "Produced a school project covering network design and implementation for a university campus."
+        ]
+      }
+    }
+  ],
+  "profile": {
+    "name": "Abrham Teshome",
+    "title": "Web and Android Developer",
+    "location": "Addis Ababa, Ethiopia",
+    "email": "abrhamteshe321@gmail.com",
+    "portfolio": "https://abrham-teshome.vercel.app/",
+    "github": "https://github.com/Abnormal03",
+    "linkedin": "https://www.linkedin.com/in/abrham-teshome-ea6203",
+    "availability": "Available for new projects",
+    "summary": "Information Systems student building practical web and Android products for local businesses and communities.",
+    "education": "Information Systems student",
+    "skillGroups": [
+      {
+        "name": "Web development",
+        "skills": [
+          "JavaScript",
+          "React",
+          "Node.js",
+          "Express"
+        ]
+      },
+      {
+        "name": "Data and APIs",
+        "skills": [
+          "PostgreSQL",
+          "MongoDB",
+          "Prisma"
+        ]
+      },
+      {
+        "name": "Mobile and software",
+        "skills": [
+          "React Native",
+          "Java",
+          "C#",
+          ".NET Framework",
+          "C++"
+        ]
+      },
+      {
+        "name": "Tools",
+        "skills": [
+          "Git",
+          "GitHub",
+          "Docker",
+          "AI agent development"
+        ]
+      }
+    ],
+    "verifiedEvidence": [
+      "Gym Platform project notes record passing mobile TypeScript checks, backend helper checks, JavaScript syntax checks, and a web production build. Live trainer onboarding checks and product-owner review remain open."
+    ]
+  }
+}

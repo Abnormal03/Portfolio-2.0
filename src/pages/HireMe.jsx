@@ -15,8 +15,7 @@ const HireMe = () => {
                         Let's Work Together
                     </h1>
                     <p className='text-gray-400 text-lg max-w-2xl mx-auto'>
-                        I'm always excited to take on new challenges and collaborate on innovative projects.
-                        Whether you need a full-stack application, or API development let's discuss how we can bring your ideas to life.
+                        I&apos;m open to new challenges and collaborations. Whether you need a full-stack application or API development, let&apos;s discuss how I can help bring your idea to life.
                     </p>
                 </div>
                 <Services />

@@ -1,35 +1,62 @@
-import React from 'react'
-import { IoLogoJavascript } from "react-icons/io5";
-import { FaNodeJs, FaReact, FaJava, FaBattleNet } from "react-icons/fa";
-import { SiCplusplus, SiExpress, SiMongodb } from "react-icons/si";
-import { TbBrandReactNative, TbBrandCSharp } from "react-icons/tb";
+import { FaJava, FaRobot } from 'react-icons/fa6'
+import { SiCplusplus, SiDocker, SiDotnet, SiExpress, SiGit, SiGithub, SiJavascript, SiMongodb, SiNodedotjs, SiPostgresql, SiPrisma, SiReact } from 'react-icons/si'
+import { TbBrandCSharp, TbBrandReactNative } from 'react-icons/tb'
+import portfolioData from '../../data.json'
 
+const skillIcons = {
+    'JavaScript': SiJavascript,
+    'React': SiReact,
+    'Node.js': SiNodedotjs,
+    'Express': SiExpress,
+    'PostgreSQL': SiPostgresql,
+    'MongoDB': SiMongodb,
+    'Prisma': SiPrisma,
+    'React Native': TbBrandReactNative,
+    'Java': FaJava,
+    'C#': TbBrandCSharp,
+    '.NET Framework': SiDotnet,
+    'C++': SiCplusplus,
+    'Git': SiGit,
+    'GitHub': SiGithub,
+    'Docker': SiDocker,
+    'AI agent development': FaRobot,
+}
 
 const More = () => {
-    const iconStyle = 'flex items-center gap-1 text-lg text-white px-3 py-2 bg-primary-dark/10 rounded-lg w-fit';
-    return (
-        <div className='text-white mt-20 z-40 bg-neutral-dark w-full h-fit -mx-3 lg:-mx-10 lg:p-10 px-5 animate-reveal delay-100'>
-            <div className='lg:flex justify-between'>
-                <div>
-                    <p className='text-ternary-dark text-sm'>Expertise</p>
-                    <h1 className='text-4xl font-bold'>My Skills</h1>
-                </div>
-                <p className='text-gray-400 text-sm my-3 max-w-100'>Specialized in building responsive and progressive website that is scalable as the your users.</p>
-            </div>
-            <div className='flex flex-wrap gap-1 items-center justify-center lg:justify-start mt-5'>
-                <p className={iconStyle}> <IoLogoJavascript className='text-primary-dark' /> JavaScript</p>
-                <p className={iconStyle}> <FaNodeJs className='text-primary-dark' />  Node</p>
-                <p className={iconStyle}> <FaReact className='text-primary-dark' />  React</p>
-                <p className={iconStyle}> <SiExpress className='text-primary-dark' /> Express</p>
-                <p className={iconStyle}> <SiMongodb className='text-primary-dark' /> MongoDb</p>
-                <p className={iconStyle}><TbBrandReactNative className='text-primary-dark' /> React Native</p>
-                <p className={iconStyle}> <SiCplusplus className='text-primary-dark' /> C++</p>
-                <p className={iconStyle}> <FaJava className='text-primary-dark' /> Java</p>
-                <p className={iconStyle}> <TbBrandCSharp className='text-primary-dark' /> C#</p>
-                <p className={iconStyle}> <FaBattleNet className='text-primary-dark' /> .NET Framework</p>
+    const { skillGroups } = portfolioData.profile
 
+    return (
+        <section className='border-t border-white/10 bg-neutral-dark px-5 py-12 text-white sm:px-8 lg:px-10 lg:py-16'>
+            <div className='mx-auto max-w-7xl'>
+                <div className='mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between'>
+                    <div>
+                        <p className='text-sm font-semibold text-ternary-dark'>Expertise</p>
+                        <h2 className='mt-1 text-3xl font-bold sm:text-4xl'>Tools I work with</h2>
+                    </div>
+                    <p className='max-w-xl leading-6 text-gray-300'>I use these technologies to build web and mobile apps, backend APIs, and AI-powered tools.</p>
+                </div>
+
+                <div className='grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4'>
+                    {skillGroups.map(group => (
+                        <article key={group.name} className='rounded-xl border border-white/10 bg-white/5 p-4'>
+                            <h3 className='mb-3 font-semibold text-white'>{group.name}</h3>
+                            <ul className='flex flex-wrap gap-2'>
+                                {group.skills.map(skill => {
+                                    const Icon = skillIcons[skill]
+
+                                    return (
+                                        <li key={skill} className='inline-flex items-center gap-2 rounded-lg bg-primary-dark/15 px-2.5 py-1.5 text-sm text-gray-100'>
+                                            {Icon && <Icon aria-hidden='true' className='text-primary-dark' />}
+                                            {skill}
+                                        </li>
+                                    )
+                                })}
+                            </ul>
+                        </article>
+                    ))}
+                </div>
             </div>
-        </div>
+        </section>
     )
 }
 

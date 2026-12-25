@@ -9,11 +9,21 @@
 }
 
 @layer base {
-
     html,
-    body {
+    body,
+    #root {
+        min-height: 100%;
+        background-color: #121212;
         font-family: var(--font-inter);
-        height: 100%;
+    }
+
+    body {
+        min-height: 100vh;
+    }
+
+    :focus-visible {
+        outline: 3px solid #ADFF2F;
+        outline-offset: 3px;
     }
 }
 
@@ -63,5 +73,64 @@
 
     .delay-300 {
         animation-delay: 300ms;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .animate-reveal,
+    .animate-swipe {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+@supports (padding: env(safe-area-inset-bottom)) {
+    .mobile-nav {
+        padding-bottom: calc(0.5rem + env(safe-area-inset-bottom));
+    }
+}
+
+@media print {
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    html,
+    body {
+        background: #fff !important;
+        color: #0f172a !important;
+    }
+
+    .print-hidden {
+        display: none !important;
+    }
+
+    .resume-page {
+        min-height: 0 !important;
+        padding: 0 !important;
+        background: #fff !important;
+        color: #0f172a !important;
+    }
+
+    .resume-paper {
+        max-width: none !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    .resume-section,
+    .resume-paper article {
+        break-inside: avoid;
     }
 }

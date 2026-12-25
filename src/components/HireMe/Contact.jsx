@@ -6,7 +6,8 @@ const Contact = () => {
         email: '',
         projectType: '',
         budget: '',
-        message: ''
+        message: '',
+        subject: ''
     });
 
     const handleChange = (e) => {
@@ -39,8 +40,9 @@ const Contact = () => {
             <form onSubmit={handleSubmit} className='space-y-6'>
                 <div className='grid md:grid-cols-2 gap-6'>
                     <div>
-                        <label className='block text-gray-300 mb-2'>Name</label>
+                        <label htmlFor='contact-name' className='block text-gray-300 mb-2'>Name</label>
                         <input
+                            id='contact-name'
                             type='text'
                             name='name'
                             value={formData.name}
@@ -51,8 +53,9 @@ const Contact = () => {
                         />
                     </div>
                     <div>
-                        <label className='block text-gray-300 mb-2'>Email</label>
+                        <label htmlFor='contact-email' className='block text-gray-300 mb-2'>Email</label>
                         <input
+                            id='contact-email'
                             type='email'
                             name='email'
                             value={formData.email}
@@ -65,8 +68,9 @@ const Contact = () => {
                 </div>
                 <div className='grid md:grid-cols-2 gap-6'>
                     <div>
-                        <label className='block text-gray-300 mb-2'>Project Type</label>
+                        <label htmlFor='contact-project-type' className='block text-gray-300 mb-2'>Project Type</label>
                         <select
+                            id='contact-project-type'
                             name='projectType'
                             value={formData.projectType}
                             onChange={handleChange}
@@ -79,16 +83,17 @@ const Contact = () => {
                             <option value='consulting'>Technical Consulting</option>
                             <option value='other'>Other</option>
                         </select>
-                        {formData.projectType === 'other' && <p className='text-sm text-ternary-dark/50'>Please specify you answer in the project details</p>}
+                        {formData.projectType === 'other' && <p className='mt-2 text-sm text-ternary-dark'>Please describe the project type in the project details.</p>}
                     </div>
                     <div>
-                        <label className='block text-gray-300 mb-2'>Subject</label>
-                        <input type='text' name='subject' value={formData.subject} onChange={handleChange} required className='w-full px-4 py-3 bg-neutral-dark border border-gray-600 rounded-lg text-white focus:border-primary-dark focus:outline-none transition-colors' placeholder='Project subject or title' />
+                        <label htmlFor='contact-subject' className='block text-gray-300 mb-2'>Subject</label>
+                        <input id='contact-subject' type='text' name='subject' value={formData.subject} onChange={handleChange} required className='w-full px-4 py-3 bg-neutral-dark border border-gray-600 rounded-lg text-white focus:border-primary-dark focus:outline-none transition-colors' placeholder='Project subject or title' />
                     </div>
                 </div>
                 <div>
-                    <label className='block text-gray-300 mb-2'>Project Details</label>
+                    <label htmlFor='contact-message' className='block text-gray-300 mb-2'>Project Details</label>
                     <textarea
+                        id='contact-message'
                         name='message'
                         value={formData.message}
                         onChange={handleChange}
